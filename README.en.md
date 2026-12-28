@@ -15,10 +15,11 @@ I build **AI agents and full-stack tools**. I’ve always wanted to make a map, 
 - [**lgx-route-mcp**](https://github.com/GitHub-qixi/lgx-route-mcp) runs the same **Go** planner in an MCP server and a browser via WebAssembly.
 - [**lgx-route-studio**](https://github.com/GitHub-qixi/lgx-route-studio) is a **TypeScript** app for comparing walks and inspecting tool calls, built with React, Hono and SQLite.
 
-I’m also building [my-harness](https://github.com/GitHub-qixi/my-harness) to explore the agent loop and turning my approach to reading source code into a [project walkthrough skill](https://github.com/GitHub-qixi/myself-skills/tree/main/project-deep-dive).
+I’m also building [my-harness](https://github.com/GitHub-qixi/my-harness) to explore the agent loop and turning my approach to reading source code into a [project walkthrough skill](https://github.com/GitHub-qixi/myself-skills/blob/main/project-deep-dive/SKILL.md).
 
 ### Engineering notes
 
+- [One tool call, two model requests](notes/agent-loop.en.md)
 - [Why did closing one bridge take 15 seconds?](notes/first-query.en.md)
 - [Why ask twice for a walk from “the park” to “the park”?](notes/places.en.md)
 - [Why avoiding 36 steps adds 300 meters](notes/walking.en.md)

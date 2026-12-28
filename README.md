@@ -15,10 +15,11 @@
 - [**lgx-route-mcp**](https://github.com/GitHub-qixi/lgx-route-mcp) 让 MCP 服务和浏览器共用一套 **Go** 算路引擎。
 - [**lgx-route-studio**](https://github.com/GitHub-qixi/lgx-route-studio) 用 **TypeScript**、React 和 Hono 实现路线对比与调用回放。
 
-地图之外，我在 [my-harness](https://github.com/GitHub-qixi/my-harness) 里实现 Agent 循环，也把读源码的方法整理成了 [项目学习 Skill](https://github.com/GitHub-qixi/myself-skills/tree/main/project-deep-dive)。
+地图之外，我在 [my-harness](https://github.com/GitHub-qixi/my-harness) 里实现 Agent 循环，也把读源码的方法整理成了 [项目学习 Skill](https://github.com/GitHub-qixi/myself-skills/blob/main/project-deep-dive/SKILL.md)。
 
 ### 开发笔记
 
+- [一次工具调用，两轮模型请求](notes/agent-loop.md)
 - [慢网下，封一座桥为什么要等近 15 秒？](https://github.com/GitHub-qixi/lgx-route-studio/blob/v0.3.0/docs/first-query.md)
 - [从公园到公园，为什么要问两次？](notes/places.md)
 - [避开 36 级台阶，为什么要多走 300 米？](notes/walking.md)
