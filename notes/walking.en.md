@@ -8,7 +8,7 @@ I put South Station and the art museum on opposite banks of a fictional river. T
 
 ## Two calls, one changed constraint
 
-The [Python agent](https://github.com/GitHub-qixi/lgx-route-agent/blob/v0.1.0/src/lgx_route_agent/agent.py) resolves names before planning. For example, “公园” matches two parks on different banks. The agent asks for clarification. Once it has unambiguous IDs, it calls `plan_route` twice with identical endpoints, waypoint and closures. Only `stepFree` changes.
+The [Python agent](https://github.com/GitHub-qixi/lgx-route-agent/blob/v0.2.0/src/lgx_route_agent/agent.py) resolves names before planning. For example, “公园” matches two parks on different banks. The agent [asks for clarification](places.en.md). Once it has unambiguous IDs, it calls `plan_route` twice with identical endpoints, waypoint and closures. Only `stepFree` changes.
 
 | Segment distances in meters | Total | Stairs |
 | --- | ---: | ---: |

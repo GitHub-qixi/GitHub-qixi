@@ -2,7 +2,7 @@
 
 I build **AI agents and full-stack tools**. I’ve always wanted to make a map, so I drew a city called Qichuan and asked a walking agent how far I’d have to go to avoid 36 steps.
 
-**[Map](https://github-qixi.github.io/lgx-route-studio/)** · [Close a bridge](https://github-qixi.github.io/lgx-route-studio/#from=station&to=museum&mode=free&closed=sun-bridge) · [Notes](notes/walking.en.md) · [中文](README.md)
+**[Map](https://github-qixi.github.io/lgx-route-studio/)** · [Ask](https://github-qixi.github.io/lgx-route-studio/#ask) · [Close a bridge](https://github-qixi.github.io/lgx-route-studio/#from=station&to=museum&mode=free&closed=sun-bridge) · [中文](README.md)
 
 <p><a href="https://github-qixi.github.io/lgx-route-studio/">
   <picture>
@@ -11,10 +11,15 @@ I build **AI agents and full-stack tools**. I’ve always wanted to make a map, 
   </picture>
 </a></p>
 
-- [**lgx-route-agent**](https://github.com/GitHub-qixi/lgx-route-agent) uses **Python** to resolve places, call MCP tools and check 13 routing scenarios.
+- [**lgx-route-agent**](https://github.com/GitHub-qixi/lgx-route-agent) uses **Python** to clarify ambiguous names, call MCP tools and check 18 routing scenarios.
 - [**lgx-route-mcp**](https://github.com/GitHub-qixi/lgx-route-mcp) runs the same **Go** planner in an MCP server and a browser via WebAssembly.
 - [**lgx-route-studio**](https://github.com/GitHub-qixi/lgx-route-studio) is a **TypeScript** app for comparing walks and inspecting tool calls, built with React, Hono and SQLite.
 
 I’m also building [my-harness](https://github.com/GitHub-qixi/my-harness) to explore the agent loop and collecting [Skills](https://github.com/GitHub-qixi/myself-skills) for learning from source code.
+
+### Engineering notes
+
+- [Why ask twice for a walk from “the park” to “the park”?](notes/places.en.md)
+- [Why avoiding 36 steps adds 300 meters](notes/walking.en.md)
 
 [Email me](mailto:3535680189@qq.com) · [All repositories](https://github.com/GitHub-qixi?tab=repositories)

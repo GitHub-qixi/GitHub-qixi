@@ -6,9 +6,9 @@
 
 ![南站到美术馆的两条路线](../assets/qichuan.svg)
 
-## 把问题交给两次工具调用
+## 只改一个条件，再算一次
 
-第一步是确认地点。输入“公园”时，`search_places` 会找到柳堤公园和滨江公园。两个地方隔着一条河。程序在这里停下来请用户选择，避免沿着错误的起点算出一条看似合理的路线。
+第一步是确认地点。输入“公园”时，`search_places` 会找到柳堤公园和滨江公园。两个地方隔着一条河。程序在这里停下来[请用户选择](places.md)，以免从错误的起点算出一条看似合理的路线。
 
 地点确定后，[Python Agent](https://github.com/GitHub-qixi/lgx-route-agent/blob/v0.1.0/src/lgx_route_agent/agent.py) 调用两次 `plan_route`。两次使用同一张图、同一个途经点和同一组封路条件，只改变 `stepFree`。
 
