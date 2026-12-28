@@ -6,7 +6,7 @@ I build **AI agents and full-stack tools**. I’ve always wanted to make a map, 
 
 <p><a href="https://github-qixi.github.io/lgx-route-studio/?lang=en">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/qichuan-mobile-en.svg">
+    <source media="(max-width: 659px), (min-width: 768px) and (max-width: 959px)" srcset="./assets/qichuan-mobile-en.svg">
     <img src="./assets/qichuan-en.svg" width="100%" alt="In fictional Qichuan, the shortest walk is 1,140 m and the step-free route is 1,440 m. The detour adds 300 m.">
   </picture>
 </a></p>

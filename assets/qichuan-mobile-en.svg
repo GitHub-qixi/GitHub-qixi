@@ -12,25 +12,33 @@
   <g clip-path="url(#frame)">
     <rect width="600" height="266" fill="url(#city)"/>
     <path d="M-24 20 92 38 171 -25H-24ZM-20 199 Q95 206 199 274H-20Z M438 -16q49 81 185 86v-90Z M512 276q5-68 110-89v99Z" fill="#cceacf"/>
-    <g fill="none" stroke="#fff" stroke-width="11"><path d="M-30 201L79 172L173 -22 M212 92L158 -20 M134 172L162 275 M423 291L521 92l140 -34 M466 172l70 116"/></g>
+    <g fill="none" stroke="#fff" stroke-width="11"><path d="M-30 201L79 172L173 -22 M212 92L158 -20 M134 172L162 275 M423 291L521 92l140 -34 M442 172l70 116"/></g>
     <g fill="none">
       <path d="M328 -40 q-68 82 -21 153 t-25 211" stroke="#c4e6ce" stroke-width="121"/>
       <path d="M328 -40 q-68 82 -21 153 t-25 211" stroke="#fff" stroke-width="105"/>
       <path d="M328 -40 q-68 82 -21 153 t-25 211" stroke="#addfec" stroke-width="94"/>
       <path d="M272 113q5 4 10 0t10 0m13 17q5 4 10 0t10 0" stroke="#e4f9fc" stroke-width="2.5"/>
     </g>
-    <g transform="translate(12 260)"><circle cy="3" r="5" fill="#8bc0a8"/><circle r="5" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="3" fill="#b3dfae"/></g><g transform="translate(51 251)"><circle cy="3" r="7" fill="#8bc0a8"/><circle r="7" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="4.2" fill="#b3dfae"/></g><g transform="translate(90 242)"><circle cy="3" r="9" fill="#8bc0a8"/><circle r="9" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="5.3999999999999995" fill="#b3dfae"/></g><g transform="translate(129 233)"><circle cy="3" r="11" fill="#8bc0a8"/><circle r="11" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="6.6" fill="#b3dfae"/></g><g transform="translate(15 258)"><circle cy="3" r="5" fill="#8bc0a8"/><circle r="5" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="3" fill="#b3dfae"/></g><g transform="translate(54 249)"><circle cy="3" r="7" fill="#8bc0a8"/><circle r="7" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="4.2" fill="#b3dfae"/></g><g transform="translate(93 240)"><circle cy="3" r="9" fill="#8bc0a8"/><circle r="9" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="5.3999999999999995" fill="#b3dfae"/></g><g transform="translate(132 231)"><circle cy="3" r="11" fill="#8bc0a8"/><circle r="11" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="6.6" fill="#b3dfae"/></g><g transform="translate(18 256)"><circle cy="3" r="5" fill="#8bc0a8"/><circle r="5" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="3" fill="#b3dfae"/></g><g transform="translate(57 247)"><circle cy="3" r="7" fill="#8bc0a8"/><circle r="7" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="4.2" fill="#b3dfae"/></g><g transform="translate(96 238)"><circle cy="3" r="9" fill="#8bc0a8"/><circle r="9" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="5.3999999999999995" fill="#b3dfae"/></g>
-    <g transform="translate(25 16)"><circle cy="3" r="11" fill="#8bc0a8"/><circle r="11" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="6.6" fill="#b3dfae"/></g><g transform="translate(52 23)"><circle cy="3" r="9" fill="#8bc0a8"/><circle r="9" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="5.3999999999999995" fill="#b3dfae"/></g><g transform="translate(567 27)"><circle cy="3" r="14" fill="#8bc0a8"/><circle r="14" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="8.4" fill="#b3dfae"/></g><g transform="translate(539 18)"><circle cy="3" r="10" fill="#8bc0a8"/><circle r="10" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="6" fill="#b3dfae"/></g><g transform="translate(577 233)"><circle cy="3" r="14" fill="#8bc0a8"/><circle r="14" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="8.4" fill="#b3dfae"/></g><g transform="translate(545 252)"><circle cy="3" r="9" fill="#8bc0a8"/><circle r="9" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="5.3999999999999995" fill="#b3dfae"/></g>
+    <g transform="translate(12 260)"><circle cy="3" r="5" fill="#8bc0a8"/><circle r="5" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="3" fill="#b3dfae"/></g>
+    <g transform="translate(51 251)"><circle cy="3" r="7" fill="#8bc0a8"/><circle r="7" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="4.2" fill="#b3dfae"/></g>
+    <g transform="translate(90 242)"><circle cy="3" r="9" fill="#8bc0a8"/><circle r="9" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="5.4" fill="#b3dfae"/></g>
+    <g transform="translate(129 233)"><circle cy="3" r="11" fill="#8bc0a8"/><circle r="11" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="6.6" fill="#b3dfae"/></g>
+    <g transform="translate(25 16)"><circle cy="3" r="11" fill="#8bc0a8"/><circle r="11" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="6.6" fill="#b3dfae"/></g>
+    <g transform="translate(52 23)"><circle cy="3" r="9" fill="#8bc0a8"/><circle r="9" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="5.4" fill="#b3dfae"/></g>
+    <g transform="translate(567 27)"><circle cy="3" r="14" fill="#8bc0a8"/><circle r="14" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="8.4" fill="#b3dfae"/></g>
+    <g transform="translate(539 18)"><circle cy="3" r="10" fill="#8bc0a8"/><circle r="10" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="6" fill="#b3dfae"/></g>
+    <g transform="translate(577 233)"><circle cy="3" r="14" fill="#8bc0a8"/><circle r="14" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="8.4" fill="#b3dfae"/></g>
+    <g transform="translate(545 252)"><circle cy="3" r="9" fill="#8bc0a8"/><circle r="9" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="5.4" fill="#b3dfae"/></g>
     <g fill="none" stroke-linecap="round" stroke-linejoin="round">
       <path d="M217 92h166 M219 172h169" stroke="#acbdc0" stroke-width="24"/>
-      <path d="M134 172 L212 92 H388 L521 92 M79 172 H134 L198 172 H410 L466 172 L521 92" stroke="#fff" stroke-width="19"/>
+      <path d="M134 172 L212 92 H388 L521 92 M79 172 H134 L198 172 H410 L442 172 L521 92" stroke="#fff" stroke-width="19"/>
       <path d="M134 172 L212 92 H388 L521 92" stroke="#735895" stroke-width="8" stroke-dasharray="12 14"/>
-      <path d="M79 172 H134 L198 172 H410 L466 172 L521 92" stroke="#2066d8" stroke-width="9"/>
-      <path d="M79 172 H134 L198 172 H410 L466 172 L521 92" stroke="#4b91ff" stroke-width="3.5"/>
+      <path d="M79 172 H134 L198 172 H410 L442 172 L521 92" stroke="#2066d8" stroke-width="9"/>
+      <path d="M79 172 H134 L198 172 H410 L442 172 L521 92" stroke="#4b91ff" stroke-width="3.5"/>
     </g>
     <g fill="#fff" stroke-width="4">
       <circle cx="212" cy="92" r="7" stroke="#735895"/><circle cx="388" cy="92" r="7" stroke="#735895"/>
-      <circle cx="134" cy="172" r="7" stroke="#2066d8"/><circle cx="466" cy="172" r="7" stroke="#2066d8"/>
+      <circle cx="134" cy="172" r="7" stroke="#2066d8"/><circle cx="442" cy="172" r="7" stroke="#2066d8"/>
     </g>
     <g transform="translate(79 121) scale(0.89)">
       <g stroke="#39717a" stroke-width="2.5" stroke-linejoin="round">
@@ -52,15 +60,15 @@
     <g stroke="#fff" stroke-width="4">
       <circle cx="79" cy="172" r="13" fill="#007562"/><circle cx="521" cy="92" r="13" fill="#d85233"/>
     </g>
-    <g text-anchor="middle" font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="20" font-weight="650">
+    <g text-anchor="middle" font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="30" font-weight="650">
       <g fill="#183d40" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">
-        <text x="79" y="212">South Station</text>
-        <text x="521" y="132">Art Museum</text>
+        <text x="71" y="216" font-size="27"><tspan>South</tspan><tspan x="71" dy="29">Station</tspan></text>
+        <text x="525" y="150" font-size="27"><tspan>Art</tspan><tspan x="525" dy="30">Museum</tspan></text>
       </g>
-      <rect x="160" y="34" width="280" height="41" rx="12" fill="#fff" stroke="#cbbdd7" stroke-width="2"/>
-      <text x="300" y="62" fill="#56416e">1,140 m · 36 steps</text>
-      <rect x="160" y="189" width="280" height="41" rx="12" fill="#fff" stroke="#a6c6e5" stroke-width="2"/>
-      <text x="300" y="217" fill="#164f9f">1,440 m · No stairs</text>
+      <rect x="138" y="22" width="324" height="52" rx="12" fill="#fff" stroke="#cbbdd7" stroke-width="2"/>
+      <text x="300" y="59" fill="#56416e">1,140 m · 36 steps</text>
+      <rect x="138" y="191" width="324" height="52" rx="12" fill="#fff" stroke="#a6c6e5" stroke-width="2"/>
+      <text x="300" y="228" fill="#164f9f">1,440 m · No stairs</text>
     </g>
   </g>
 </svg>

@@ -6,7 +6,7 @@
 
 <p><a href="https://github-qixi.github.io/lgx-route-studio/">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/qichuan-mobile.svg">
+    <source media="(max-width: 659px), (min-width: 768px) and (max-width: 959px)" srcset="./assets/qichuan-mobile.svg">
     <img src="./assets/qichuan.svg" width="100%" alt="栖川示意图。南站到美术馆，走石阶桥 1,140 米，避开台阶要走 1,440 米，多走 300 米。">
   </picture>
 </a></p>
