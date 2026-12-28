@@ -20,6 +20,7 @@ I’m also building [my-harness](https://github.com/GitHub-qixi/my-harness) to e
 ### Engineering notes
 
 - [One tool call, two model requests](notes/agent-loop.en.md)
+- [Why did tapping a park close a bridge?](https://github.com/GitHub-qixi/lgx-route-studio/blob/v0.4.1/docs/map-labels.md#why-did-tapping-a-park-close-a-bridge)
 - [Why did closing one bridge take 15 seconds?](notes/first-query.en.md)
 - [Why ask twice for a walk from “the park” to “the park”?](notes/places.en.md)
 - [Why avoiding 36 steps adds 300 meters](notes/walking.en.md)

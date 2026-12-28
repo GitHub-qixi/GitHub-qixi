@@ -1,74 +1,117 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 266" width="600" height="266" role="img" aria-labelledby="title desc">
   <title id="title">Qichuan · South Station to the Art Museum</title>
   <desc id="desc">1,140 meters over the Stone Bridge, or 1,440 meters without stairs.</desc>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .streets { fill: #2f4352; }
+      .blocks { fill: #1a2b38; }
+      .buildings { fill: #233848; }
+      .parks { fill: #193e3b; }
+      .lanes { stroke: #465d6a; }
+      .bank { stroke: #2b5751; }
+      .quay { stroke: #507887; }
+      .water { stroke: #164b68; }
+      .ripples { stroke: #5197ac; }
+      .shade { fill: #163733; }
+      .leaf { fill: #286052; }
+      .crown { fill: #3a8064; }
+      .bridge { stroke: #607689; }
+      .outline { stroke: #101e30; }
+      .stairs { stroke: #d2aeff; }
+      .walk { stroke: #3999ff; }
+      .line { stroke: #94d5ff; }
+      .stops { fill: #152233; }
+      .train { stroke: #1c4651; }
+      .platform { stroke: #789ca3; }
+      .hall { fill: #c2d4c9; }
+      .roof { fill: #61b4ae; }
+      .entrance { fill: #ffe5ac; }
+      .car { fill: #d6edf0; }
+      .window { fill: #ffd584; }
+      .stripe { stroke: #fc9159; }
+      .museum { stroke: #624735; }
+      .facade { fill: #e5af6d; }
+      .columns { stroke: #ffedb6; }
+      .gable { fill: #f7a663; }
+      .clock { fill: #fff3c5; }
+      .endpoints { stroke: #0f202b; }
+      .start { fill: #47d8bb; }
+      .finish { fill: #ff9367; }
+      .place { fill: #ecf6fc; stroke: #12202a; }
+      .stairs-box { fill: #27263e; stroke: #896caa; }
+      .stairs-text { fill: #e8d5ff; }
+      .walk-box { fill: #172d43; stroke: #537fa8; }
+      .walk-text { fill: #b6e0ff; }
+    }
+  </style>
   <defs>
     <clipPath id="frame"><rect width="600" height="266" rx="17"/></clipPath>
     <pattern id="city" width="171" height="116" patternTransform="rotate(-15)" patternUnits="userSpaceOnUse">
-      <rect width="171" height="116" fill="#fcfdfb"/>
-      <path d="M4 4h70v51H4zm76 0h87v51H80zM4 61h112v50H4zm118 0h45v50h-45z" fill="#e9efed"/>
-      <path d="M13 13h21v31H13zm32 0h18v31H45zm44-1h33v15H89zm0 21h32v12H89zm44-21h22v35h-22zM11 70h57v14H11zm12 21h44v12H23zm54-22h29v32H77zm54 2h26v31h-26z" fill="#dfe8e5"/>
+      <rect class="streets" width="171" height="116" fill="#fcfdfb"/>
+      <path class="blocks" d="M4 4h70v51H4zm76 0h87v51H80zM4 61h112v50H4zm118 0h45v50h-45z" fill="#e9efed"/>
+      <path class="buildings" d="M13 13h21v31H13zm32 0h18v31H45zm44-1h33v15H89zm0 21h32v12H89zm44-21h22v35h-22zM11 70h57v14H11zm12 21h44v12H23zm54-22h29v32H77zm54 2h26v31h-26z" fill="#dfe8e5"/>
     </pattern>
   </defs>
   <g clip-path="url(#frame)">
     <rect width="600" height="266" fill="url(#city)"/>
-    <path d="M-24 20 92 38 171 -25H-24ZM-20 199 Q95 206 199 274H-20Z M438 -16q49 81 185 86v-90Z M512 276q5-68 110-89v99Z" fill="#cceacf"/>
-    <g fill="none" stroke="#fff" stroke-width="11"><path d="M-30 201L79 172L173 -22 M212 92L158 -20 M134 172L162 275 M423 291L521 92l140 -34 M442 172l70 116"/></g>
+    <path class="parks" d="M-24 20 92 38 171 -25H-24ZM-20 199 Q95 206 199 274H-20Z M438 -16q49 81 185 86v-90Z M512 276q5-68 110-89v99Z" fill="#cceacf"/>
+    <g class="lanes" fill="none" stroke="#fff" stroke-width="11"><path d="M-30 201L79 172L173 -22 M212 92L158 -20 M134 172L162 275 M423 291L521 92l140 -34 M442 172l70 116"/></g>
     <g fill="none">
-      <path d="M328 -40 q-68 82 -21 153 t-25 211" stroke="#c4e6ce" stroke-width="121"/>
-      <path d="M328 -40 q-68 82 -21 153 t-25 211" stroke="#fff" stroke-width="105"/>
-      <path d="M328 -40 q-68 82 -21 153 t-25 211" stroke="#addfec" stroke-width="94"/>
-      <path d="M272 113q5 4 10 0t10 0m13 17q5 4 10 0t10 0" stroke="#e4f9fc" stroke-width="2.5"/>
+      <path class="bank" d="M328 -40 q-68 82 -21 153 t-25 211" stroke="#c4e6ce" stroke-width="121"/>
+      <path class="quay" d="M328 -40 q-68 82 -21 153 t-25 211" stroke="#fff" stroke-width="105"/>
+      <path class="water" d="M328 -40 q-68 82 -21 153 t-25 211" stroke="#addfec" stroke-width="94"/>
+      <path class="ripples" d="M272 113q5 4 10 0t10 0m13 17q5 4 10 0t10 0" stroke="#e4f9fc" stroke-width="2.5"/>
     </g>
-    <g transform="translate(12 260)"><circle cy="3" r="5" fill="#8bc0a8"/><circle r="5" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="3" fill="#b3dfae"/></g>
-    <g transform="translate(51 251)"><circle cy="3" r="7" fill="#8bc0a8"/><circle r="7" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="4.2" fill="#b3dfae"/></g>
-    <g transform="translate(90 242)"><circle cy="3" r="9" fill="#8bc0a8"/><circle r="9" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="5.4" fill="#b3dfae"/></g>
-    <g transform="translate(129 233)"><circle cy="3" r="11" fill="#8bc0a8"/><circle r="11" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="6.6" fill="#b3dfae"/></g>
-    <g transform="translate(25 16)"><circle cy="3" r="11" fill="#8bc0a8"/><circle r="11" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="6.6" fill="#b3dfae"/></g>
-    <g transform="translate(52 23)"><circle cy="3" r="9" fill="#8bc0a8"/><circle r="9" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="5.4" fill="#b3dfae"/></g>
-    <g transform="translate(567 27)"><circle cy="3" r="14" fill="#8bc0a8"/><circle r="14" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="8.4" fill="#b3dfae"/></g>
-    <g transform="translate(539 18)"><circle cy="3" r="10" fill="#8bc0a8"/><circle r="10" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="6" fill="#b3dfae"/></g>
-    <g transform="translate(577 233)"><circle cy="3" r="14" fill="#8bc0a8"/><circle r="14" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="8.4" fill="#b3dfae"/></g>
-    <g transform="translate(545 252)"><circle cy="3" r="9" fill="#8bc0a8"/><circle r="9" fill="#9cd5ab"/><circle cx="-2.5" cy="-3" r="5.4" fill="#b3dfae"/></g>
+    <g transform="translate(12 260)"><circle class="shade" cy="3" r="5" fill="#8bc0a8"/><circle class="leaf" r="5" fill="#9cd5ab"/><circle class="crown" cx="-2.5" cy="-3" r="3" fill="#b3dfae"/></g>
+    <g transform="translate(51 251)"><circle class="shade" cy="3" r="7" fill="#8bc0a8"/><circle class="leaf" r="7" fill="#9cd5ab"/><circle class="crown" cx="-2.5" cy="-3" r="4.2" fill="#b3dfae"/></g>
+    <g transform="translate(90 242)"><circle class="shade" cy="3" r="9" fill="#8bc0a8"/><circle class="leaf" r="9" fill="#9cd5ab"/><circle class="crown" cx="-2.5" cy="-3" r="5.4" fill="#b3dfae"/></g>
+    <g transform="translate(129 233)"><circle class="shade" cy="3" r="11" fill="#8bc0a8"/><circle class="leaf" r="11" fill="#9cd5ab"/><circle class="crown" cx="-2.5" cy="-3" r="6.6" fill="#b3dfae"/></g>
+    <g transform="translate(25 16)"><circle class="shade" cy="3" r="11" fill="#8bc0a8"/><circle class="leaf" r="11" fill="#9cd5ab"/><circle class="crown" cx="-2.5" cy="-3" r="6.6" fill="#b3dfae"/></g>
+    <g transform="translate(52 23)"><circle class="shade" cy="3" r="9" fill="#8bc0a8"/><circle class="leaf" r="9" fill="#9cd5ab"/><circle class="crown" cx="-2.5" cy="-3" r="5.4" fill="#b3dfae"/></g>
+    <g transform="translate(567 27)"><circle class="shade" cy="3" r="14" fill="#8bc0a8"/><circle class="leaf" r="14" fill="#9cd5ab"/><circle class="crown" cx="-2.5" cy="-3" r="8.4" fill="#b3dfae"/></g>
+    <g transform="translate(539 18)"><circle class="shade" cy="3" r="10" fill="#8bc0a8"/><circle class="leaf" r="10" fill="#9cd5ab"/><circle class="crown" cx="-2.5" cy="-3" r="6" fill="#b3dfae"/></g>
+    <g transform="translate(577 233)"><circle class="shade" cy="3" r="14" fill="#8bc0a8"/><circle class="leaf" r="14" fill="#9cd5ab"/><circle class="crown" cx="-2.5" cy="-3" r="8.4" fill="#b3dfae"/></g>
+    <g transform="translate(545 252)"><circle class="shade" cy="3" r="9" fill="#8bc0a8"/><circle class="leaf" r="9" fill="#9cd5ab"/><circle class="crown" cx="-2.5" cy="-3" r="5.4" fill="#b3dfae"/></g>
     <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M217 92h166 M219 172h169" stroke="#acbdc0" stroke-width="24"/>
-      <path d="M134 172 L212 92 H388 L521 92 M79 172 H134 L198 172 H410 L442 172 L521 92" stroke="#fff" stroke-width="19"/>
-      <path d="M134 172 L212 92 H388 L521 92" stroke="#735895" stroke-width="8" stroke-dasharray="12 14"/>
-      <path d="M79 172 H134 L198 172 H410 L442 172 L521 92" stroke="#2066d8" stroke-width="9"/>
-      <path d="M79 172 H134 L198 172 H410 L442 172 L521 92" stroke="#4b91ff" stroke-width="3.5"/>
+      <path class="bridge" d="M217 92h166 M219 172h169" stroke="#acbdc0" stroke-width="24"/>
+      <path class="outline" d="M134 172 L212 92 H388 L521 92 M79 172 H134 L198 172 H410 L442 172 L521 92" stroke="#fff" stroke-width="19"/>
+      <path class="stairs" d="M134 172 L212 92 H388 L521 92" stroke="#735895" stroke-width="8" stroke-dasharray="12 14"/>
+      <path class="walk" d="M79 172 H134 L198 172 H410 L442 172 L521 92" stroke="#2066d8" stroke-width="9"/>
+      <path class="line" d="M79 172 H134 L198 172 H410 L442 172 L521 92" stroke="#4b91ff" stroke-width="3.5"/>
     </g>
-    <g fill="#fff" stroke-width="4">
-      <circle cx="212" cy="92" r="7" stroke="#735895"/><circle cx="388" cy="92" r="7" stroke="#735895"/>
-      <circle cx="134" cy="172" r="7" stroke="#2066d8"/><circle cx="442" cy="172" r="7" stroke="#2066d8"/>
+    <g class="stops" fill="#fff" stroke-width="4">
+      <circle class="stairs" cx="212" cy="92" r="7" stroke="#735895"/><circle class="stairs" cx="388" cy="92" r="7" stroke="#735895"/>
+      <circle class="walk" cx="134" cy="172" r="7" stroke="#2066d8"/><circle class="walk" cx="442" cy="172" r="7" stroke="#2066d8"/>
     </g>
     <g transform="translate(79 121) scale(0.89)">
-      <g stroke="#39717a" stroke-width="2.5" stroke-linejoin="round">
-        <path d="M-43 25h86" stroke="#a4bab5" stroke-width="4"/>
-        <path d="M-34 0H6v20h-40Z" fill="#fff3ca"/><path d="M-41 0L-27-12H4L16 0Z" fill="#6ea998"/>
-        <path d="M-28 7h18v13h-18Z" fill="#fff"/><path d="M-2 2Q-2-11 12-11h10q14 0 14 13v16H-2Z" fill="#fffdf4"/>
-        <rect x="3" y="-5" width="28" height="13" rx="3" fill="#87c7d5"/><path d="M-2 14h38" stroke="#e8804a" stroke-width="5"/>
+      <g class="train" stroke="#39717a" stroke-width="2.5" stroke-linejoin="round">
+        <path class="platform" d="M-43 25h86" stroke="#a4bab5" stroke-width="4"/>
+        <path class="hall" d="M-34 0H6v20h-40Z" fill="#fff3ca"/><path class="roof" d="M-41 0L-27-12H4L16 0Z" fill="#6ea998"/>
+        <path class="entrance" d="M-28 7h18v13h-18Z" fill="#fff"/><path class="car" d="M-2 2Q-2-11 12-11h10q14 0 14 13v16H-2Z" fill="#fffdf4"/>
+        <rect class="window" x="3" y="-5" width="28" height="13" rx="3" fill="#87c7d5"/><path class="stripe" d="M-2 14h38" stroke="#e8804a" stroke-width="5"/>
         <path d="M6 19v4m23-4v4" stroke-width="6"/>
       </g>
     </g>
     <g transform="translate(521 47) scale(0.89)">
-      <g stroke="#865939" stroke-linejoin="round" stroke-width="2.1">
-        <path d="M-36 18h72v5h-72zM-31-5h62v23h-62z" fill="#edc48a"/>
-        <path d="M-27-6v23m14-23v23M0-6v23m14-23v23M27-6v23" stroke-width="6" stroke="#fff9df"/>
-        <path d="M-39-7l39-19L39-7v5h-78Z" fill="#e39460"/><circle cy="-13" r="4" fill="#ffedc6"/>
+      <g class="museum" stroke="#865939" stroke-linejoin="round" stroke-width="2.1">
+        <path class="facade" d="M-36 18h72v5h-72zM-31-5h62v23h-62z" fill="#edc48a"/>
+        <path class="columns" d="M-27-6v23m14-23v23M0-6v23m14-23v23M27-6v23" stroke-width="6" stroke="#fff9df"/>
+        <path class="gable" d="M-39-7l39-19L39-7v5h-78Z" fill="#e39460"/><circle class="clock" cy="-13" r="4" fill="#ffedc6"/>
         <path d="M-41 25h82m-75-7h70"/>
       </g>
     </g>
-    <g stroke="#fff" stroke-width="4">
-      <circle cx="79" cy="172" r="13" fill="#007562"/><circle cx="521" cy="92" r="13" fill="#d85233"/>
+    <g class="endpoints" stroke="#fff" stroke-width="4">
+      <circle class="start" cx="79" cy="172" r="13" fill="#007562"/><circle class="finish" cx="521" cy="92" r="13" fill="#d85233"/>
     </g>
     <g text-anchor="middle" font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="30" font-weight="650">
-      <g fill="#183d40" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">
+      <g class="place" fill="#183d40" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">
         <text x="71" y="216" font-size="27"><tspan>South</tspan><tspan x="71" dy="29">Station</tspan></text>
         <text x="525" y="150" font-size="27"><tspan>Art</tspan><tspan x="525" dy="30">Museum</tspan></text>
       </g>
-      <rect x="138" y="22" width="324" height="52" rx="12" fill="#fff" stroke="#cbbdd7" stroke-width="2"/>
-      <text x="300" y="59" fill="#56416e">1,140 m · 36 steps</text>
-      <rect x="138" y="191" width="324" height="52" rx="12" fill="#fff" stroke="#a6c6e5" stroke-width="2"/>
-      <text x="300" y="228" fill="#164f9f">1,440 m · No stairs</text>
+      <rect class="stairs-box" x="138" y="22" width="324" height="52" rx="12" fill="#fff" stroke="#cbbdd7" stroke-width="2"/>
+      <text class="stairs-text" x="300" y="59" fill="#56416e">1,140 m · 36 steps</text>
+      <rect class="walk-box" x="138" y="191" width="324" height="52" rx="12" fill="#fff" stroke="#a6c6e5" stroke-width="2"/>
+      <text class="walk-text" x="300" y="228" fill="#164f9f">1,440 m · No stairs</text>
     </g>
   </g>
 </svg>
