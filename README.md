@@ -2,7 +2,7 @@
 
 我做 **AI Agent 和全栈开发**。一直想写自己的地图软件，就画了一座叫「栖川」的小城，试着让 Agent 帮我绕开台阶。
 
-**[打开地图](https://github-qixi.github.io/lgx-route-studio/)** · [试试问路](https://github-qixi.github.io/lgx-route-studio/#ask) · [封桥绕行](https://github-qixi.github.io/lgx-route-studio/#from=station&to=museum&mode=free&closed=sun-bridge) · [English](README.en.md)
+**[打开地图](https://github-qixi.github.io/lgx-route-studio/)** · [问路](https://github-qixi.github.io/lgx-route-studio/#ask) · [封桥绕行](https://github-qixi.github.io/lgx-route-studio/#from=station&to=museum&mode=free&closed=sun-bridge) · [English](README.en.md)
 
 <p><a href="https://github-qixi.github.io/lgx-route-studio/">
   <picture>
