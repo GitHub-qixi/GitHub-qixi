@@ -1,6 +1,6 @@
 ## Hi, I’m qixi
 
-I build **AI agents and full-stack tools**. I’ve always wanted to make a map, so I drew a city called Qichuan and asked a walking agent how far I’d have to go to avoid 36 steps.
+I build **AI agents and full-stack tools**. I’ve always wanted to make a map, so I drew a city called Qichuan. How much farther would I have to walk to avoid 36 steps? I built a route planner to find out.
 
 **[Map](https://github-qixi.github.io/lgx-route-studio/)** · [Ask](https://github-qixi.github.io/lgx-route-studio/#ask) · [Close a bridge](https://github-qixi.github.io/lgx-route-studio/#from=station&to=museum&mode=free&closed=sun-bridge) · [中文](README.md)
 

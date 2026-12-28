@@ -28,6 +28,8 @@ A fixed cost penalty can still lead a solver up the stairs when the detour is lo
 
 The [test suite](https://github.com/GitHub-qixi/lgx-route-mcp/blob/v0.1.0/routing/plan_test.go) compares Dijkstra with an independent Floyd–Warshall implementation across 16 origins, 16 destinations, eight bridge closure combinations and two policies. That covers 4,096 cases. It also verifies direction, distance and stair counts along each returned path.
 
-The [TypeScript viewer](https://github.com/GitHub-qixi/lgx-route-studio/blob/v0.1.0/src/domain.ts) validates imported traces, then recomputes the walk using the Go planner in WebAssembly. The example trace comes from MCP. The public interactive map recomputes locally in the browser.
+The [TypeScript viewer](https://github.com/GitHub-qixi/lgx-route-studio/blob/v0.3.0/src/domain.ts) checks each imported trace against the map. The opening trip comes from an MCP session. Go precomputes common routes at build time, so closing a bridge works even after losing connectivity. Open **调用记录** and click **复算** to check a trip against the live WebAssembly engine.
+
+The [slow-network experiment](https://github.com/GitHub-qixi/lgx-route-studio/blob/v0.3.0/docs/first-query.md) records the cost of the first closure and the trade-off in the size of the initial JavaScript bundle.
 
 Qichuan is fictional. Its step counts do not cover real-world slope, width or elevator availability.

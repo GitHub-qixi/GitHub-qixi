@@ -35,6 +35,6 @@
 uvx --from git+https://github.com/GitHub-qixi/lgx-route-agent@v0.2.0 lgx-route-agent "公园到公园，避开台阶" --choose willow --choose park --json
 ```
 
-[浏览器版](https://github.com/GitHub-qixi/lgx-route-studio/blob/v0.2.0/src/question.ts)用异步生成器暂停和继续问路。输入被改写或对话框关闭时，旧查询不能再更新地图。网页版在本地运行 Go WebAssembly，本机服务还可以交给 Python 通过 MCP 再次核对。两条路径使用同一份虚构路网，以上例子都不需要模型密钥。
+[浏览器版](https://github.com/GitHub-qixi/lgx-route-studio/blob/v0.3.0/src/question.ts)用异步生成器暂停和继续问路。输入被改写或对话框关闭时，旧查询不能再更新地图。网页根据 Go 生成的索引查找地名和路线，点击「复算」时再加载完整引擎。本机服务也能交给 Python 通过 MCP 再次核对。两条路径使用同一份虚构路网，以上例子都不需要模型密钥。
 
 [查看 Python 回归案例](https://github.com/GitHub-qixi/lgx-route-agent/blob/v0.2.0/evals/walks.json) · [查看浏览器测试](https://github.com/GitHub-qixi/lgx-route-studio/blob/v0.2.0/e2e/ask.spec.ts) · [继续读算路笔记](walking.md)

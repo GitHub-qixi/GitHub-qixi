@@ -35,6 +35,8 @@
 
 [Go 测试](https://github.com/GitHub-qixi/lgx-route-mcp/blob/v0.1.0/routing/plan_test.go)用 Floyd–Warshall 独立计算各点之间的距离，与实际使用的 Dijkstra 算法核对。16 个起点 × 16 个终点 × 8 种封桥组合 × 2 种台阶策略，共 4,096 组。每条可达路线还要逐段检查起终点、方向、距离和台阶总数。
 
-[TypeScript 客户端](https://github.com/GitHub-qixi/lgx-route-studio/blob/v0.1.0/src/domain.ts)导入记录时，先确认每一段路都接得上，再由[浏览器中的 Go 引擎](https://github.com/GitHub-qixi/lgx-route-studio/blob/v0.1.0/src/client.ts)重算。在线地图的首次画面来自真实 MCP 记录，后续交互在本地运行 WebAssembly。打开「调用记录」能看到两者的区别。
+[TypeScript 客户端](https://github.com/GitHub-qixi/lgx-route-studio/blob/v0.3.0/src/domain.ts)导入记录时先确认每一段路都接得上，再核对地名、路线和距离。首次画面来自实测 MCP 记录。常用路线由 Go 在构建时预先计算，封桥后就能直接在浏览器里查到结果。打开「调用记录」，点击「复算」，还可以用 WebAssembly 实时跑一遍。
+
+我把两版的测试方法、首次封桥耗时和首页体积变化记在了[慢网实验](https://github.com/GitHub-qixi/lgx-route-studio/blob/v0.3.0/docs/first-query.md)里。
 
 栖川是虚构路网。这里只验证是否包含台阶，真实出行还要考虑坡度、路宽、电梯状态等信息。
