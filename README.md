@@ -19,6 +19,7 @@
 
 ### 开发笔记
 
+- [慢网下，封一座桥为什么要等近 15 秒？](https://github.com/GitHub-qixi/lgx-route-studio/blob/v0.3.0/docs/first-query.md)
 - [从公园到公园，为什么要问两次？](notes/places.md)
 - [避开 36 级台阶，为什么要多走 300 米？](notes/walking.md)
 
