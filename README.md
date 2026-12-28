@@ -11,7 +11,7 @@
   </picture>
 </a></p>
 
-- [**lgx-route-agent**](https://github.com/GitHub-qixi/lgx-route-agent) 用 **Python** 编排 MCP 工具，地名不明确时先追问，再比较路线。
+- [**lgx-route-agent**](https://github.com/GitHub-qixi/lgx-route-agent) 用 **Python** 编排 MCP 工具，遇到同名地点先追问，再比较两条路线。
 - [**lgx-route-mcp**](https://github.com/GitHub-qixi/lgx-route-mcp) 让 MCP 服务和浏览器共用一套 **Go** 算路引擎。
 - [**lgx-route-studio**](https://github.com/GitHub-qixi/lgx-route-studio) 用 **TypeScript**、React 和 Hono 实现路线对比与调用回放。
 

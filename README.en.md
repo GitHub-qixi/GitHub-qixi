@@ -11,11 +11,11 @@ I build **AI agents and full-stack tools**. I’ve always wanted to make a map, 
   </picture>
 </a></p>
 
-- [**lgx-route-agent**](https://github.com/GitHub-qixi/lgx-route-agent) uses **Python** to clarify ambiguous names, call MCP tools and check 18 routing scenarios.
+- [**lgx-route-agent**](https://github.com/GitHub-qixi/lgx-route-agent) uses **Python** to clarify ambiguous place names before comparing two walks with MCP tools.
 - [**lgx-route-mcp**](https://github.com/GitHub-qixi/lgx-route-mcp) runs the same **Go** planner in an MCP server and a browser via WebAssembly.
 - [**lgx-route-studio**](https://github.com/GitHub-qixi/lgx-route-studio) is a **TypeScript** app for comparing walks and inspecting tool calls, built with React, Hono and SQLite.
 
-I’m also building [my-harness](https://github.com/GitHub-qixi/my-harness) to explore the agent loop and collecting [Skills](https://github.com/GitHub-qixi/myself-skills) for learning from source code.
+I’m also building [my-harness](https://github.com/GitHub-qixi/my-harness) to explore the agent loop and turning my approach to reading source code into a [project walkthrough skill](https://github.com/GitHub-qixi/myself-skills/tree/main/project-deep-dive).
 
 ### Engineering notes
 
