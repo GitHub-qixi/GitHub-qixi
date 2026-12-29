@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 256" width="960" height="256" role="img" aria-labelledby="title desc">
+  <title id="title">Qichuan · Two parks, one museum</title>
+  <desc id="desc">Willow Park on the west bank is 755 m from the museum, across Willow Bridge. River Park on the east bank is 680 m away.</desc>
+  <style>
+    .streets { fill: #fcfdfa; }
+    .block { fill: #e8efea; }
+    .house { fill: #dfe9e3; }
+    .path { stroke: #cbdcd2; }
+    .lawn { fill: #cbe9c6; }
+    .bank { stroke: #aed4b4; }
+    .river { stroke: #a8dfe9; }
+    .wave { stroke: #ecfcff; }
+    .leaf { fill: #86c883; }
+    .light { fill: #b9dc8b; }
+    .shade { fill: #47996c; }
+    .trunk { stroke: #446d56; }
+    .pier { stroke: #849b92; }
+    .rim { stroke: #fff; }
+    .west { stroke: #00755f; }
+    .east { stroke: #2063c3; }
+    .w-stop { fill: #00755f; }
+    .e-stop { fill: #2063c3; }
+    .stop { fill: white; }
+    .goal { fill: #c9512e; }
+    .distance { fill: #fff; }
+    .west-text { fill: #005c49; }
+    .east-text { fill: #194f9c; }
+    .label { fill: #163b3f; stroke: #f8fcf7; }
+    @media (prefers-color-scheme: dark) {
+      .streets { fill: #2d4350; }
+      .block { fill: #1e303c; }
+      .house { fill: #253a45; }
+      .path { stroke: #3b5564; }
+      .lawn { fill: #193f37; }
+      .bank { stroke: #2e6b5e; }
+      .river { stroke: #185573; }
+      .wave { stroke: #74bace; }
+      .leaf { fill: #408968; }
+      .light { fill: #6ab279; }
+      .shade { fill: #296351; }
+      .trunk { stroke: #83b991; }
+      .pier { stroke: #8aafb6; }
+      .rim { stroke: #102433; }
+      .west { stroke: #47dfb1; }
+      .east { stroke: #70b4ff; }
+      .w-stop { fill: #47dfb1; }
+      .e-stop { fill: #70b4ff; }
+      .stop { fill: #142433; }
+      .goal { fill: #ff9765; }
+      .distance { fill: #162733; }
+      .west-text { fill: #a2f7d6; }
+      .east-text { fill: #bcdeff; }
+      .label { fill: #f6fbff; stroke: #12232d; }
+    }
+  </style>
+  <defs>
+    <pattern id="city" width="175" height="112" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <rect width="175" height="112" class="streets"/>
+      <path d="M8 6h90v42H8zM108 6h60v42h-60zM8 59h47v47H8zM64 59h104v47H64z" class="block"/>
+      <path d="M13 12h55v13H13zM13 30h24v12H13zM76 12h15v30H76zM115 13h45v9h-45zM115 28h21v12h-21zM18 68h27v31H18zM70 66h37v31H70zM114 67h45v12h-45zM114 84h20v13h-20z" class="house"/>
+    </pattern>
+    <g id="tree">
+      <ellipse cx="1" cy="0" rx="14" ry="4" fill="#225030" opacity=".16"/>
+      <path class="trunk" d="M0 0v-15" stroke-width="4" stroke-linecap="round"/>
+      <path class="shade" d="M0-7c-11 0-16-8-12-18 4-11 8-16 13-16s9 7 12 18C16-14 10-7 0-7Z"/>
+      <ellipse class="leaf" cx="-2" cy="-25" rx="10" ry="15"/>
+      <ellipse class="light" cx="-5" cy="-30" rx="5" ry="8"/>
+    </g>
+    <g id="grove">
+      <path d="M-71-5Q-23-23 66-12l-2 14H-66Z" class="leaf"/>
+      <use xlink:href="#tree" transform="translate(-40 -6) scale(.98)"/>
+      <use xlink:href="#tree" transform="translate(37 -4) scale(1.18)"/>
+      <use xlink:href="#tree" transform="translate(-17 -9) scale(1.36)"/>
+      <use xlink:href="#tree" transform="translate(56 0) scale(.67)"/>
+      <use xlink:href="#tree" transform="translate(-58 0) scale(.68)"/>
+      <g stroke="#855236" stroke-width="3" stroke-linecap="round">
+        <path d="M-11 0v-21M23 0v-21M-15-8h42M-13-15h38" fill="none"/>
+        <path d="M-14-10h40M-14-17h40" stroke="#e49850"/>
+      </g>
+    </g>
+    <g id="museum" stroke="#845030" stroke-width="2.8" stroke-linejoin="round">
+      <ellipse cx="0" cy="0" rx="61" ry="6" fill="#795935" stroke="none" opacity=".18"/>
+      <path d="M-44-33h88v30h-88z" fill="#e9b572"/>
+      <path stroke-width="8" d="M-35-32v27m18-27v27M0-32v27m17-27v27m18-27v27" stroke="#fff1c6"/>
+      <path d="M-53-35L0-60l53 25v5H-53Z" fill="#ea9057"/>
+      <path d="M-33-36L0-52l33 16z" stroke="none" fill="#ffd196"/>
+      <circle cy="-42" r="5" fill="#fff7db"/>
+      <path d="M-48-6h96v6h-96z" fill="#f7dcb0"/>
+      <path d="M-54 0H54"/>
+    </g>
+    <g id="wake" fill="none" class="wave" stroke-width="2.5" stroke-linecap="round">
+      <path d="M-17 0q4-4 8 0t8 0t8 0t8 0M-6 10q4-4 8 0t8 0"/>
+    </g>
+    <g id="pavilion" stroke="#386463" stroke-width="2" stroke-linejoin="round">
+      <path fill="#fae8c1" d="M-31-20h62V0h-62Z"/>
+      <path fill="#76b9ab" d="M-37-20l9-9h56l9 9Z"/>
+      <path fill="#ffca85" d="M-9-34H9V0H-9z"/>
+      <path fill="#548f87" d="M-13-34L0-43l13 9Z"/>
+      <path d="M-21-14v8m42-8v8M0 0v-9" stroke-width="5"/>
+      <circle cy="-24" r="4" fill="#fff"/>
+    </g>
+    <clipPath id="bounds"><rect width="960" height="256" rx="21"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="960" height="256" fill="url(#city)"/>
+    <path fill="none" class="streets" stroke="none" d="M132 272 323-25H303L113 270ZM565-20 720 275H740L583-20Z"/>
+    <path class="lawn" d="M0 0H255Q200 25 235 92L0 153ZM320 264Q342 72 553 115L616 259ZM786-5H969V81ZM804 266L966 176V265Z"/>
+    <g fill="none" stroke-linecap="round">
+      <path class="bank" stroke-width="106" d="M289-30C264 56 351 148 287 280"/>
+      <path class="streets" stroke="white" stroke-width="90" opacity=".45" d="M289-30C264 56 351 148 287 280"/>
+      <path class="river" stroke-width="82" d="M289-30C264 56 351 148 287 280"/>
+      <use xlink:href="#wake" transform="translate(299 28) scale(0.8)"/><use xlink:href="#wake" transform="translate(307 162) scale(1)"/><use xlink:href="#wake" transform="translate(326 208) scale(0.65)"/>
+      <path d="M241 91h130" stroke-width="35" class="pier"/>
+      <path d="M241 91h130" stroke-width="28" stroke="#e5eced"/>
+      <path d="M249 77v28m114-28v28" class="pier" stroke-width="5"/>
+    </g>
+    <use xlink:href="#tree" transform="translate(28 50) scale(0.69)"/>
+    <use xlink:href="#tree" transform="translate(54 27) scale(0.52)"/>
+    <use xlink:href="#tree" transform="translate(535 245) scale(0.78)"/>
+    <use xlink:href="#tree" transform="translate(563 251) scale(0.57)"/>
+    <use xlink:href="#tree" transform="translate(942 65) scale(0.88)"/>
+    <use xlink:href="#tree" transform="translate(918 42) scale(0.65)"/>
+    <use xlink:href="#tree" transform="translate(884 20) scale(0.6)"/>
+    <use xlink:href="#tree" transform="translate(892 252) scale(0.82)"/>
+    <use xlink:href="#tree" transform="translate(929 242) scale(1.16)"/>
+    <use xlink:href="#tree" transform="translate(951 256) scale(0.7)"/>
+    <use xlink:href="#grove" transform="translate(120 73) scale(1.08)"/>
+    <use xlink:href="#grove" transform="translate(429 171) scale(1.03)"/>
+    <use xlink:href="#museum" transform="translate(844 106) scale(1.22)"/>
+    <use xlink:href="#pavilion" transform="translate(474 75) scale(0.98)"/>
+    <g stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path class="rim" stroke-width="20" d="M120 91H680Q698 91 713 100L746 119Q757 126 773 126H844 M429 189H697Q710 189 722 181L799 134Q812 126 817 126H844"/>
+      <path class="west" stroke-width="10" d="M120 91H680Q698 91 713 100L746 119Q757 126 773 126H844"/>
+      <path class="east" stroke-width="10" d="M429 189H697Q710 189 722 181L799 134Q812 126 817 126H844"/>
+    </g>
+    <circle class="stop west" cx="474" cy="91" r="8" stroke-width="5"/><circle class="stop east" cx="697" cy="189" r="8" stroke-width="5"/>
+    <g class="rim" stroke-width="5">
+      <circle class="w-stop" cx="120" cy="91" r="14"/>
+      <circle class="e-stop" cx="429" cy="189" r="14"/>
+      <circle class="goal" cx="844" cy="126" r="14"/>
+    </g>
+    <g text-anchor="middle" font-family="system-ui,'Microsoft YaHei','PingFang SC',sans-serif" font-weight="700" font-size="24">
+      <g class="label" paint-order="stroke" stroke-linejoin="round" stroke-width="7">
+        <text x="120" y="137">Willow Park</text>
+        <text x="429" y="235">River Park</text>
+        <text x="844" y="174">Art Museum</text>
+      </g>
+      <g transform="translate(604 91)"><rect class="distance west" x="-59" y="-22" width="118" height="44" rx="14" stroke-width="3"/><text class="west-text" y="9">755 m</text></g>
+      <g transform="translate(584 189)"><rect class="distance east" x="-59" y="-22" width="118" height="44" rx="14" stroke-width="3"/><text class="east-text" y="9">680 m</text></g>
+    </g>
+  </g>
+</svg>
